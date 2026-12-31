@@ -12,3 +12,7 @@ The Canon names what lives here:
 - `canon/` — the empirical case against the Great Lie
 
 *This room stands raised and empty, awaiting ingathering — see INGATHERING.md.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
